@@ -57,6 +57,7 @@ main > section:nth-of-type(even) {
 /* Container */
 .container {
 	width: 80%;
+	max-width: 1200px;
 	margin: auto;
 	overflow: hidden;
 	padding: 0 20px;
@@ -400,10 +401,29 @@ footer .container {
 	align-items: center;
 }
 
-footer a {
+footer a,
+footer .footer-link-button {
 	color: var(--footer-link);
 	text-decoration: none;
 	margin: 0 5px;
+}
+
+footer .footer-link-button {
+	background: none;
+	border: 0;
+	padding: 0;
+	font: inherit;
+	cursor: pointer;
+}
+
+footer a:hover,
+footer .footer-link-button:hover {
+	text-decoration: underline;
+}
+
+footer a:focus-visible,
+footer .footer-link-button:focus-visible {
+	outline-color: var(--footer-link);
 }
 
 /* Button Styles */
