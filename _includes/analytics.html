@@ -1,10 +1,32 @@
 	<!-- Google tag (gtag.js) with Consent Mode v2; the banner is in js/consent.js -->
 	<script>
 		(function () {
-			var granted = false;
+			var KEY = 'mad-analytics-consent';
+			var stored = null;
 			try {
-				granted = window.localStorage.getItem('mad-analytics-consent') === 'granted';
+				stored = window.localStorage.getItem(KEY);
 			} catch (e) {}
+
+			// Approximate the EEA, the UK, and Switzerland by timezone. The same
+			// check decides whether js/consent.js shows the banner.
+			var timezone = '';
+			try {
+				timezone = Intl.DateTimeFormat().resolvedOptions().timeZone || '';
+			} catch (e) {}
+			var consentRegions = /^(Europe\/(Amsterdam|Andorra|Athens|Belfast|Berlin|Bratislava|Brussels|Bucharest|Budapest|Busingen|Copenhagen|Dublin|Gibraltar|Guernsey|Helsinki|Isle_of_Man|Jersey|Lisbon|Ljubljana|London|Luxembourg|Madrid|Malta|Mariehamn|Monaco|Oslo|Paris|Prague|Riga|Rome|San_Marino|Sofia|Stockholm|Tallinn|Vaduz|Vatican|Vienna|Vilnius|Warsaw|Zagreb|Zurich)|Atlantic\/(Canary|Faroe|Madeira|Reykjavik)|Africa\/(Ceuta|Melilla)|Asia\/(Famagusta|Nicosia)|Arctic\/Longyearbyen)$/;
+			var requiresConsent = consentRegions.test(timezone);
+
+			// Analytics is on by default outside the consent regions. Inside them
+			// it stays off until the visitor accepts; either way a stored choice
+			// wins.
+			var granted = requiresConsent ? stored === 'granted' : stored !== 'denied';
+			window.MAD_ANALYTICS_CONSENT = {
+				timezone: timezone,
+				requiresConsent: requiresConsent,
+				stored: stored,
+				granted: granted
+			};
+
 			window.dataLayer = window.dataLayer || [];
 			function gtag(){dataLayer.push(arguments);}
 			window.gtag = gtag;

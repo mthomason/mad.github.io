@@ -1,30 +1,24 @@
 /**
  * Analytics consent banner.
  *
- * Google Consent Mode v2 defaults to analytics_storage: denied (set inline in
- * each page's <head>). This file shows an Accept/Decline banner only to
- * visitors in the EEA, the UK, and Switzerland, and upgrades the consent to
- * granted when they accept. The choice is remembered in localStorage.
+ * The inline tag in _includes/analytics.html sets the Consent Mode default and
+ * exposes MAD_ANALYTICS_CONSENT: analytics is granted outside the EEA, the UK,
+ * and Switzerland, and denied inside them until the visitor accepts. This file
+ * shows the Accept/Decline banner only inside those regions and only while no
+ * choice is stored. A choice is remembered in localStorage.
  */
 (function () {
 	var KEY = 'mad-analytics-consent';
-	var stored = null;
-	try {
-		stored = window.localStorage.getItem(KEY);
-	} catch (e) {}
+	var state = window.MAD_ANALYTICS_CONSENT;
 
-	if (stored === 'granted' || stored === 'denied') {
+	// The inline default did not run (or was blocked); do not show a banner.
+	if (!state || typeof state.requiresConsent !== 'boolean') {
 		return;
 	}
-
-	// The timezone is an approximation, but it keeps the banner off every
-	// other visitor's screen without a third-party geolocation service.
-	var timezone = '';
-	try {
-		timezone = Intl.DateTimeFormat().resolvedOptions().timeZone || '';
-	} catch (e) {}
-	var consentRegions = /^(Europe\/(Amsterdam|Andorra|Athens|Belfast|Berlin|Bratislava|Brussels|Bucharest|Budapest|Busingen|Copenhagen|Dublin|Gibraltar|Guernsey|Helsinki|Isle_of_Man|Jersey|Lisbon|Ljubljana|London|Luxembourg|Madrid|Malta|Mariehamn|Monaco|Oslo|Paris|Prague|Riga|Rome|San_Marino|Sofia|Stockholm|Tallinn|Vaduz|Vatican|Vienna|Vilnius|Warsaw|Zagreb|Zurich)|Atlantic\/(Canary|Faroe|Madeira|Reykjavik)|Africa\/(Ceuta|Melilla)|Asia\/(Famagusta|Nicosia)|Arctic\/Longyearbyen)$/;
-	if (!consentRegions.test(timezone)) {
+	if (state.stored === 'granted' || state.stored === 'denied') {
+		return;
+	}
+	if (!state.requiresConsent) {
 		return;
 	}
 
