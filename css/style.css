@@ -191,12 +191,13 @@ header .language-switch [aria-current="page"] {
 	transition: transform 0.3s, background-color 0.3s;
 }
 
-.sponsor-button.secondary-button {
+/* The translucent secondary style only reads over the dark hero image. */
+.hero .sponsor-button.secondary-button {
 	background-color: rgba(255, 255, 255, 0.18);
 	border: 1px solid rgba(255, 255, 255, 0.6);
 }
 
-.sponsor-button.secondary-button:hover {
+.hero .sponsor-button.secondary-button:hover {
 	background-color: rgba(255, 255, 255, 0.3);
 }
 

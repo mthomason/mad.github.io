@@ -1,7 +1,7 @@
 {
 	"name": "MAD Designer",
 	"short_name": "MAD Designer",
-	"description": "MAD Designer is a powerful mobile business intelligence tool that lets you design, view, and share custom reports directly from your enterprise data. Built for SQL Server and MySQL databases, it enables professionals to transform raw data into clear, actionable insights on iPhone, iPad, and Mac (Designed for iPad).",
+	"description": "MAD Designer is a business intelligence report designer for macOS, Windows, and iOS. Connect to PostgreSQL, MySQL, MariaDB, SQL Server, and SQLite, build queries, and design reports.",
 	"icons": [
 		{
 			"src": "/img/mad-designer-icon-72.png",
