@@ -102,6 +102,10 @@ header .language-switch [aria-current="page"] {
 	text-align: center;
 	color: #ffffff;
 	background: url('../img/hero-bg.jpg') no-repeat center center/cover;
+	background-image: image-set(
+		url('../img/hero-bg.webp') type('image/webp'),
+		url('../img/hero-bg.jpg') type('image/jpeg')
+	);
 }
 
 .hero::before {
