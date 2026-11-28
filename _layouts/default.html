@@ -34,6 +34,8 @@
 </head>
 <body>
 
+	<a class="skip-link" href="#main-content">{% if page_lang contains "zh" %}跳到主要内容{% elsif page_lang contains "ja" %}メインコンテンツへスキップ{% elsif page_lang contains "pt" %}Pular para o conteúdo principal{% elsif page_lang contains "de" %}Zum Hauptinhalt springen{% elsif page_lang contains "es" %}Saltar al contenido principal{% else %}Skip to main content{% endif %}</a>
+
 {% include header.html %}
 
 {{ content }}

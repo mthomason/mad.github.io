@@ -3,11 +3,11 @@
 			<div class="logo">
 				<a href="{{ '/' | relative_url }}">
 					<div class="logo-background">
-						<img src="{{ '/img/icon-designer96x64.png' | relative_url }}" alt="MAD Designer Logo" />
+						<img src="{{ '/img/icon-designer96x64.png' | relative_url }}" alt="MAD Designer Logo" width="96" height="64" />
 					</div>
 				</a>
 			</div>
-			<nav>
+			<nav aria-label="{% if page_lang contains "zh" %}主导航{% elsif page_lang contains "ja" %}メインナビゲーション{% elsif page_lang contains "pt" %}Navegação principal{% elsif page_lang contains "de" %}Hauptnavigation{% elsif page_lang contains "es" %}Navegación principal{% else %}Primary{% endif %}">
 				<ul>
 					<li><a href="mad-file-type.html">{% if page_lang contains "zh" %}.mad 文件类型{% elsif page_lang contains "ja" %}.mad ファイル形式{% elsif page_lang contains "pt" %}Tipo de arquivo .mad{% elsif page_lang contains "de" %}.mad-Dateityp{% elsif page_lang contains "es" %}Tipo de archivo .mad{% else %}.mad File Type{% endif %}</a></li>
 					<li><a href="https://docs.everydayapps.com{{ site.data.docs_paths[page_lang] }}/" target="_blank" rel="noopener">{% if page_lang contains "zh" %}文档{% elsif page_lang contains "ja" %}ドキュメント{% elsif page_lang contains "pt" %}Documentação{% elsif page_lang contains "de" %}Dokumentation{% elsif page_lang contains "es" %}Documentación{% else %}Docs{% endif %}</a></li>
@@ -15,7 +15,7 @@
 					<li><a href="contact.html">{% if page_lang contains "zh" %}联系{% elsif page_lang contains "ja" %}お問い合わせ{% elsif page_lang contains "pt" %}Contato{% elsif page_lang contains "de" %}Kontakt{% elsif page_lang contains "es" %}Contacto{% else %}Contact{% endif %}</a></li>
 					<li><a href="privacy.html">{% if page_lang contains "zh" %}隐私{% elsif page_lang contains "ja" %}プライバシー{% elsif page_lang contains "pt" %}Privacidade{% elsif page_lang contains "de" %}Datenschutz{% elsif page_lang contains "es" %}Privacidad{% else %}Privacy{% endif %}</a></li>
 				</ul>
-				<div class="language-switch" role="navigation" aria-label="Language">
+				<div class="language-switch" role="navigation" aria-label="{% if page_lang contains "zh" %}语言{% elsif page_lang contains "ja" %}言語{% elsif page_lang contains "pt" %}Idioma{% elsif page_lang contains "de" %}Sprache{% elsif page_lang contains "es" %}Idioma{% else %}Language{% endif %}">
 					{% if page_lang contains "zh" %}
 					<a href="{{ en_url | relative_url }}" lang="en" hreflang="en">English</a>
 					<span aria-current="page" lang="zh-CN">简体中文</span>
