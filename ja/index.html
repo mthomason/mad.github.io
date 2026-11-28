@@ -16,13 +16,13 @@ lang: ja-JP
 			<div class="app-store-container">
 				<div class="hero-buttons">
 					<a class="sponsor-button" href="{{ site.data.versions.release_base_url }}/MAD-Designer-macOS.dmg">macOS 版をダウンロード（.dmg）</a>
-					<a class="sponsor-button" href="{{ site.data.versions.release_base_url }}/MAD-Designer-Windows-0.7.zip">Windows 版をダウンロード（.zip）</a>
+					<a class="sponsor-button" href="{{ site.data.versions.release_base_url }}/MAD-Designer-Windows-0.8.0.zip">Windows 版をダウンロード（.zip）</a>
 					<a class="sponsor-button secondary-button" href="https://github.com/mthomason/MAD" target="_blank" rel="noopener">GitHub でソースを見る</a>
 					<a class="sponsor-button secondary-button" href="https://docs.everydayapps.com{{ site.data.docs_paths[page.lang] }}/" target="_blank" rel="noopener">ドキュメントとガイド</a>
 					<a id="sponsor-link" class="sponsor-button accent-button" href="https://github.com/sponsors/mthomason" target="_blank" rel="noopener">App Store 復帰を支援する</a>
 				</div>
 				<p class="app-availability-text">Homebrew でインストール: <code>brew install --cask mthomason/tap/mad-designer</code></p>
-				<p class="app-availability-text">バージョン: アプリ {{ site.data.versions.macos_app_version }} / エンジン {{ site.data.versions.engine_version }}（{{ site.data.versions.engine_revision }}）。<strong>コンポジションレポートは、今後の 0.8 リリースで新たに追加されます。</strong>デスクトップ版は署名されていないため、Windows では SmartScreen が確認を求めます —「詳細情報」→「実行」を選択してください（<a href="https://docs.everydayapps.com{{ site.data.docs_paths[page.lang] }}/windows.html" style="color: #ffffff; text-decoration: underline;">Windows ガイド</a>を参照）。</p>
+				<p class="app-availability-text">バージョン: アプリ {{ site.data.versions.macos_app_version }} / エンジン {{ site.data.versions.engine_version }}（{{ site.data.versions.engine_revision }}）。<strong>コンポジションレポートは 0.8 で新たに追加されました。</strong>デスクトップ版は署名されていないため、Windows では SmartScreen が確認を求めます —「詳細情報」→「実行」を選択してください（<a href="https://docs.everydayapps.com{{ site.data.docs_paths[page.lang] }}/windows.html" style="color: #ffffff; text-decoration: underline;">Windows ガイド</a>を参照）。</p>
 				<p class="app-availability-text">アプリケーションの UI は、英語、簡体字中国語、日本語、ブラジルポルトガル語、ドイツ語、ラテンアメリカスペイン語で利用できます。翻訳は機械支援によるもので、誤りを含む場合があります。誤りは<a href="https://github.com/mthomason/MAD/issues" style="color: #ffffff; text-decoration: underline;">課題トラッカー</a>で報告してください。</p>
 				<p class="app-availability-text">iOS App Store でのリリースは 2027 年初頭に再開されます。スポンサーが開発と復帰を資金面で支えています。</p>
 			</div>
@@ -76,6 +76,42 @@ lang: ja-JP
 				<div class="feature">
 					<h3>6 つの UI 言語</h3>
 					<p>英語、簡体字中国語、日本語、ブラジルポルトガル語、ドイツ語、ラテンアメリカスペイン語。翻訳は機械支援によるものです。</p>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<section class="gallery composition-gallery">
+		<div class="container">
+			<h2>コンポジションレポート</h2>
+			<h3>macOS</h3>
+			<div class="gallery-container">
+				<div class="gallery-item" data-type="image" data-source="{{ '/img/composition/macos-query.png' | relative_url }}">
+					<img src="{{ '/img/composition/thumbs/macos-query.jpg' | relative_url }}" width="250" height="150" loading="lazy" decoding="async" alt="macOS のクエリデザイナーで、MySQL、PostgreSQL、SQL Server のソースが 1 つの結果に結合されている様子を示すスクリーンショット。">
+					<p>macOS のクエリデザイナー: 複数のソースクエリを 1 つの結果に結合します。</p>
+				</div>
+				<div class="gallery-item" data-type="image" data-source="{{ '/img/composition/macos-designer.png' | relative_url }}">
+					<img src="{{ '/img/composition/thumbs/macos-designer.jpg' | relative_url }}" width="250" height="150" loading="lazy" decoding="async" alt="macOS のレポートデザイナーで、コンポジションレポートがレポートバンドに配置されている様子を示すスクリーンショット。">
+					<p>macOS のレポートデザイナー: レポートバンドに配置された 1 つのコンポジションレポート。</p>
+				</div>
+				<div class="gallery-item" data-type="image" data-source="{{ '/img/composition/macos-viewer.png' | relative_url }}">
+					<img src="{{ '/img/composition/thumbs/macos-viewer.jpg' | relative_url }}" width="250" height="150" loading="lazy" decoding="async" alt="macOS のビューアーで、3 つのデータベースすべてのデータを含む最新のコンポジションレポートが表示されている様子を示すスクリーンショット。">
+					<p>macOS のビューアー: 更新してレンダリングされたコンポジションレポート。</p>
+				</div>
+			</div>
+			<h3>Windows</h3>
+			<div class="gallery-container">
+				<div class="gallery-item" data-type="image" data-source="{{ '/img/composition/windows-query.png' | relative_url }}">
+					<img src="{{ '/img/composition/thumbs/windows-query.jpg' | relative_url }}" width="250" height="150" loading="lazy" decoding="async" alt="Windows のクエリデザイナーで、MySQL、PostgreSQL、SQL Server のソースが 1 つの結果に結合されている様子を示すスクリーンショット。">
+					<p>Windows のクエリデザイナー: 複数のソースクエリを 1 つの結果に結合します。</p>
+				</div>
+				<div class="gallery-item" data-type="image" data-source="{{ '/img/composition/windows-designer.png' | relative_url }}">
+					<img src="{{ '/img/composition/thumbs/windows-designer.jpg' | relative_url }}" width="250" height="150" loading="lazy" decoding="async" alt="Windows のレポートデザイナーで、コンポジションレポートがレポートバンドに配置されている様子を示すスクリーンショット。">
+					<p>Windows のレポートデザイナー: レポートバンドに配置された 1 つのコンポジションレポート。</p>
+				</div>
+				<div class="gallery-item" data-type="image" data-source="{{ '/img/composition/windows-viewer.png' | relative_url }}">
+					<img src="{{ '/img/composition/thumbs/windows-viewer.jpg' | relative_url }}" width="250" height="150" loading="lazy" decoding="async" alt="Windows のビューアーで、3 つのデータベースすべてのデータを含む最新のコンポジションレポートが表示されている様子を示すスクリーンショット。">
+					<p>Windows のビューアー: 更新してレンダリングされたコンポジションレポート。</p>
 				</div>
 			</div>
 		</div>

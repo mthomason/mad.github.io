@@ -16,13 +16,13 @@ lang: zh-CN
 			<div class="app-store-container">
 				<div class="hero-buttons">
 					<a class="sponsor-button" href="{{ site.data.versions.release_base_url }}/MAD-Designer-macOS.dmg">下载 macOS 版（.dmg）</a>
-					<a class="sponsor-button" href="{{ site.data.versions.release_base_url }}/MAD-Designer-Windows-0.7.zip">下载 Windows 版（.zip）</a>
+					<a class="sponsor-button" href="{{ site.data.versions.release_base_url }}/MAD-Designer-Windows-0.8.0.zip">下载 Windows 版（.zip）</a>
 					<a class="sponsor-button secondary-button" href="https://github.com/mthomason/MAD" target="_blank" rel="noopener">在 GitHub 上查看源代码</a>
 					<a class="sponsor-button secondary-button" href="https://docs.everydayapps.com{{ site.data.docs_paths[page.lang] }}/" target="_blank" rel="noopener">文档与指南</a>
 					<a id="sponsor-link" class="sponsor-button accent-button" href="https://github.com/sponsors/mthomason" target="_blank" rel="noopener">赞助 App Store 重新上架</a>
 				</div>
 				<p class="app-availability-text">通过 Homebrew 安装：<code>brew install --cask mthomason/tap/mad-designer</code></p>
-				<p class="app-availability-text">版本：应用 {{ site.data.versions.macos_app_version }} / 引擎 {{ site.data.versions.engine_version }}（{{ site.data.versions.engine_revision }}）。<strong>组合报表将在即将发布的 0.8 版本中推出。</strong>桌面版构建未签名；在 Windows 上，SmartScreen 会发出询问——请选择“更多信息”→“仍要运行”（参见 <a href="https://docs.everydayapps.com{{ site.data.docs_paths[page.lang] }}/windows.html" style="color: #ffffff; text-decoration: underline;">Windows 指南</a>）。</p>
+				<p class="app-availability-text">版本：应用 {{ site.data.versions.macos_app_version }} / 引擎 {{ site.data.versions.engine_version }}（{{ site.data.versions.engine_revision }}）。<strong>组合报表是 0.8 版本的新功能。</strong>桌面版构建未签名；在 Windows 上，SmartScreen 会发出询问——请选择“更多信息”→“仍要运行”（参见 <a href="https://docs.everydayapps.com{{ site.data.docs_paths[page.lang] }}/windows.html" style="color: #ffffff; text-decoration: underline;">Windows 指南</a>）。</p>
 				<p class="app-availability-text">应用程序界面提供英语、简体中文、日语、巴西葡萄牙语、德语和拉丁美洲西班牙语版本。翻译为机器辅助完成，可能包含错误；请在<a href="https://github.com/mthomason/MAD/issues" style="color: #ffffff; text-decoration: underline;">问题跟踪器</a>中报告。</p>
 				<p class="app-availability-text">iOS App Store 版本将于 2027 年初回归。赞助者资助开发和重新上架。</p>
 			</div>
@@ -76,6 +76,42 @@ lang: zh-CN
 				<div class="feature">
 					<h3>六种界面语言</h3>
 					<p>英语、简体中文、日语、巴西葡萄牙语、德语和拉丁美洲西班牙语。翻译为机器辅助完成。</p>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<section class="gallery composition-gallery">
+		<div class="container">
+			<h2>组合报表</h2>
+			<h3>macOS</h3>
+			<div class="gallery-container">
+				<div class="gallery-item" data-type="image" data-source="{{ '/img/composition/macos-query.png' | relative_url }}">
+					<img src="{{ '/img/composition/thumbs/macos-query.jpg' | relative_url }}" width="250" height="150" loading="lazy" decoding="async" alt="macOS 查询设计器的截图，显示 MySQL、PostgreSQL 和 SQL Server 源已合并到一个结果中。">
+					<p>macOS 查询设计器：将多个源查询合并到一个结果中。</p>
+				</div>
+				<div class="gallery-item" data-type="image" data-source="{{ '/img/composition/macos-designer.png' | relative_url }}">
+					<img src="{{ '/img/composition/thumbs/macos-designer.jpg' | relative_url }}" width="250" height="150" loading="lazy" decoding="async" alt="macOS 报表设计器的截图，显示组合报表分布在各个报表带上。">
+					<p>macOS 报表设计器：跨报表带布局的一个组合报表。</p>
+				</div>
+				<div class="gallery-item" data-type="image" data-source="{{ '/img/composition/macos-viewer.png' | relative_url }}">
+					<img src="{{ '/img/composition/thumbs/macos-viewer.jpg' | relative_url }}" width="250" height="150" loading="lazy" decoding="async" alt="macOS 查看器的截图，显示包含三个数据库数据的已刷新组合报表。">
+					<p>macOS 查看器：已刷新并渲染的组合报表。</p>
+				</div>
+			</div>
+			<h3>Windows</h3>
+			<div class="gallery-container">
+				<div class="gallery-item" data-type="image" data-source="{{ '/img/composition/windows-query.png' | relative_url }}">
+					<img src="{{ '/img/composition/thumbs/windows-query.jpg' | relative_url }}" width="250" height="150" loading="lazy" decoding="async" alt="Windows 查询设计器的截图，显示 MySQL、PostgreSQL 和 SQL Server 源已合并到一个结果中。">
+					<p>Windows 查询设计器：将多个源查询合并到一个结果中。</p>
+				</div>
+				<div class="gallery-item" data-type="image" data-source="{{ '/img/composition/windows-designer.png' | relative_url }}">
+					<img src="{{ '/img/composition/thumbs/windows-designer.jpg' | relative_url }}" width="250" height="150" loading="lazy" decoding="async" alt="Windows 报表设计器的截图，显示组合报表分布在各个报表带上。">
+					<p>Windows 报表设计器：跨报表带布局的一个组合报表。</p>
+				</div>
+				<div class="gallery-item" data-type="image" data-source="{{ '/img/composition/windows-viewer.png' | relative_url }}">
+					<img src="{{ '/img/composition/thumbs/windows-viewer.jpg' | relative_url }}" width="250" height="150" loading="lazy" decoding="async" alt="Windows 查看器的截图，显示包含三个数据库数据的已刷新组合报表。">
+					<p>Windows 查看器：已刷新并渲染的组合报表。</p>
 				</div>
 			</div>
 		</div>

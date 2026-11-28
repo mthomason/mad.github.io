@@ -16,13 +16,13 @@ lang: pt-BR
 			<div class="app-store-container">
 				<div class="hero-buttons">
 					<a class="sponsor-button" href="{{ site.data.versions.release_base_url }}/MAD-Designer-macOS.dmg">Baixar para macOS (.dmg)</a>
-					<a class="sponsor-button" href="{{ site.data.versions.release_base_url }}/MAD-Designer-Windows-0.7.zip">Baixar para Windows (.zip)</a>
+					<a class="sponsor-button" href="{{ site.data.versions.release_base_url }}/MAD-Designer-Windows-0.8.0.zip">Baixar para Windows (.zip)</a>
 					<a class="sponsor-button secondary-button" href="https://github.com/mthomason/MAD" target="_blank" rel="noopener">Ver código-fonte no GitHub</a>
 					<a class="sponsor-button secondary-button" href="https://docs.everydayapps.com{{ site.data.docs_paths[page.lang] }}/" target="_blank" rel="noopener">Documentação &amp; Guias</a>
 					<a id="sponsor-link" class="sponsor-button accent-button" href="https://github.com/sponsors/mthomason" target="_blank" rel="noopener">Patrocine o relançamento na App Store</a>
 				</div>
 				<p class="app-availability-text">Instale via Homebrew: <code>brew install --cask mthomason/tap/mad-designer</code></p>
-				<p class="app-availability-text">Versão: app {{ site.data.versions.macos_app_version }} / engine {{ site.data.versions.engine_version }} ({{ site.data.versions.engine_revision }}). <strong>Os relatórios de composição são novos na próxima versão 0.8.</strong> As compilações para desktop não são assinadas; no Windows, o SmartScreen perguntará — escolha Mais informações → Executar mesmo assim (consulte o <a href="https://docs.everydayapps.com{{ site.data.docs_paths[page.lang] }}/windows.html" style="color: #ffffff; text-decoration: underline;">guia do Windows</a>).</p>
+				<p class="app-availability-text">Versão: app {{ site.data.versions.macos_app_version }} / engine {{ site.data.versions.engine_version }} ({{ site.data.versions.engine_revision }}). <strong>Os relatórios de composição são novos na versão 0.8.</strong> As compilações para desktop não são assinadas; no Windows, o SmartScreen perguntará — escolha Mais informações → Executar mesmo assim (consulte o <a href="https://docs.everydayapps.com{{ site.data.docs_paths[page.lang] }}/windows.html" style="color: #ffffff; text-decoration: underline;">guia do Windows</a>).</p>
 				<p class="app-availability-text">A interface do aplicativo está disponível em inglês, chinês simplificado, japonês, português do Brasil, alemão e espanhol latino-americano. As traduções são assistidas por máquina e podem conter erros; informe-os no <a href="https://github.com/mthomason/MAD/issues" style="color: #ffffff; text-decoration: underline;">rastreador de problemas</a>.</p>
 				<p class="app-availability-text">O lançamento na App Store para iOS retorna no início de 2027. Os patrocinadores financiam o desenvolvimento e o relançamento.</p>
 			</div>
@@ -76,6 +76,42 @@ lang: pt-BR
 				<div class="feature">
 					<h3>Seis idiomas de interface</h3>
 					<p>Inglês, chinês simplificado, japonês, português do Brasil, alemão e espanhol latino-americano. As traduções são assistidas por máquina.</p>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<section class="gallery composition-gallery">
+		<div class="container">
+			<h2>Relatórios de Composição</h2>
+			<h3>macOS</h3>
+			<div class="gallery-container">
+				<div class="gallery-item" data-type="image" data-source="{{ '/img/composition/macos-query.png' | relative_url }}">
+					<img src="{{ '/img/composition/thumbs/macos-query.jpg' | relative_url }}" width="250" height="150" loading="lazy" decoding="async" alt="Uma captura de tela do designer de consultas no macOS mostrando origens MySQL, PostgreSQL e SQL Server unidas em um único Resultado.">
+					<p>O designer de consultas no macOS: várias consultas de origem unidas em um único Resultado.</p>
+				</div>
+				<div class="gallery-item" data-type="image" data-source="{{ '/img/composition/macos-designer.png' | relative_url }}">
+					<img src="{{ '/img/composition/thumbs/macos-designer.jpg' | relative_url }}" width="250" height="150" loading="lazy" decoding="async" alt="Uma captura de tela do designer de relatórios no macOS mostrando um relatório de composição distribuído pelas faixas do relatório.">
+					<p>O designer de relatórios no macOS: um relatório de composição em suas faixas de relatório.</p>
+				</div>
+				<div class="gallery-item" data-type="image" data-source="{{ '/img/composition/macos-viewer.png' | relative_url }}">
+					<img src="{{ '/img/composition/thumbs/macos-viewer.jpg' | relative_url }}" width="250" height="150" loading="lazy" decoding="async" alt="Uma captura de tela do visualizador no macOS mostrando o relatório de composição atualizado com dados dos três bancos de dados.">
+					<p>O visualizador no macOS: o relatório de composição atualizado e renderizado.</p>
+				</div>
+			</div>
+			<h3>Windows</h3>
+			<div class="gallery-container">
+				<div class="gallery-item" data-type="image" data-source="{{ '/img/composition/windows-query.png' | relative_url }}">
+					<img src="{{ '/img/composition/thumbs/windows-query.jpg' | relative_url }}" width="250" height="150" loading="lazy" decoding="async" alt="Uma captura de tela do designer de consultas no Windows mostrando origens MySQL, PostgreSQL e SQL Server unidas em um único Resultado.">
+					<p>O designer de consultas no Windows: várias consultas de origem unidas em um único Resultado.</p>
+				</div>
+				<div class="gallery-item" data-type="image" data-source="{{ '/img/composition/windows-designer.png' | relative_url }}">
+					<img src="{{ '/img/composition/thumbs/windows-designer.jpg' | relative_url }}" width="250" height="150" loading="lazy" decoding="async" alt="Uma captura de tela do designer de relatórios no Windows mostrando um relatório de composição distribuído pelas faixas do relatório.">
+					<p>O designer de relatórios no Windows: um relatório de composição em suas faixas de relatório.</p>
+				</div>
+				<div class="gallery-item" data-type="image" data-source="{{ '/img/composition/windows-viewer.png' | relative_url }}">
+					<img src="{{ '/img/composition/thumbs/windows-viewer.jpg' | relative_url }}" width="250" height="150" loading="lazy" decoding="async" alt="Uma captura de tela do visualizador no Windows mostrando o relatório de composição atualizado com dados dos três bancos de dados.">
+					<p>O visualizador no Windows: o relatório de composição atualizado e renderizado.</p>
 				</div>
 			</div>
 		</div>

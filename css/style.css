@@ -392,6 +392,16 @@ footer a {
 	margin-bottom: 40px;
 }
 
+.composition-gallery h3 {
+	color: #0AA0D5;
+	font-size: 1.25em;
+	margin: 30px 0 15px;
+}
+
+.composition-gallery h2 + h3 {
+	margin-top: 0;
+}
+
 .gallery-container {
 	display: flex;
 	overflow-x: auto;
