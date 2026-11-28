@@ -53,6 +53,17 @@ The checker also verifies that every docs link on a localized page stays in
 that language's docs tree (and that English pages do not link a translated
 tree), using `_data/docs_paths.yml`.
 
+The built site can be audited with Playwright at desktop, tablet, and mobile
+widths.  The JSON report and screenshots are written under `/tmp` by default:
+
+```sh
+python3 -m venv .venv
+.venv/bin/pip install -r requirements-dev.txt
+.venv/bin/playwright install chromium
+python3 -m http.server 8765 --directory _site
+.venv/bin/python scripts/audit_site.py
+```
+
 This project uses tabs for indentation.
 
 ## Other Documents

@@ -21,6 +21,9 @@ Icon?
 _site/
 .jekyll-cache/
 
+# Python environment
+.venv/
+
 # Python bytecode
 __pycache__/
 *.pyc
