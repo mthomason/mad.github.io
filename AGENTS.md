@@ -2,7 +2,7 @@
 
 ## Details
 
-MAD Designer is a mobile analytics document designer built for iOS (iPhone and iPad), native macOS, and native Windows.  The desktop applications are version `0.8.0`; the engine is `9.1` (`r5164`).  **Composition Reports** are new in `0.8` (engine `9.1`): one `.mad` document combines several reports, each keeping its own query, layout, and data.  The iOS App Store release returns in early 2027; [sponsorship](https://github.com/sponsors/mthomason) funds the relaunch.
+MAD Designer is a mobile analytics document designer built for iOS (iPhone and iPad), native macOS, and native Windows.  The desktop applications are version `0.8`; the engine is `9.1` (`r5164`).  **Composition Reports** are new in `0.8` (engine `9.1`): one `.mad` document combines several reports, each keeping its own query, layout, and data.  The iOS App Store release returns in early 2027; [sponsorship](https://github.com/sponsors/mthomason) funds the relaunch.
 
 This project uses tabs for spacing.
 
@@ -23,7 +23,7 @@ Below are some details about the application:
 
 ## App Store Information
 
-**Current status**: The iOS app is not currently in the App Store; the relaunch is targeted for early 2027. The macOS and Windows applications ship `0.8.0`; the engine is `9.1` (`r5164`). The listing below is the record from the last iOS release.
+**Current status**: The iOS app is not currently in the App Store; the relaunch is targeted for early 2027. The macOS and Windows applications ship `0.8`; the engine is `9.1` (`r5164`). The listing below is the record from the last iOS release.
 
 **Name**: MAD Designer
 **Subtitle**: Mobile BI Report Builder
