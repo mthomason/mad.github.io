@@ -309,6 +309,82 @@ header .language-switch [aria-current="page"] {
 	border-radius: 5px;
 }
 
+/* Developer panel (Build on MAD) */
+main > section.developer-section {
+	background: var(--panel);
+	color: var(--panel-text);
+	padding: 56px 0;
+	text-align: left;
+	border-top: 4px solid var(--brand);
+}
+
+.developer-section h2 {
+	color: #FFFFFF;
+	margin-bottom: 32px;
+}
+
+.developer-section h2::after {
+	content: '';
+	display: block;
+	width: 48px;
+	height: 4px;
+	background: var(--brand);
+	border-radius: 2px;
+	margin-top: 12px;
+}
+
+.developer-section .audience-grid {
+	gap: 24px 40px;
+	text-align: left;
+}
+
+.developer-section .audience-item {
+	background: transparent;
+	border: 0;
+	border-top: 1px solid var(--panel-border);
+	border-radius: 0;
+	padding: 20px 0 0;
+}
+
+.developer-section .audience-item h3 {
+	margin: 0 0 8px;
+	font-size: 1.15em;
+	line-height: 1.4;
+}
+
+.developer-section .audience-item h3 a {
+	color: var(--footer-link);
+	text-decoration: none;
+	border-bottom: 1px solid rgba(108, 200, 232, 0.45);
+	padding-bottom: 2px;
+}
+
+.developer-section .audience-item h3 a:hover,
+.developer-section .audience-item h3 a:focus-visible {
+	border-bottom-color: var(--footer-link);
+	color: #FFFFFF;
+}
+
+.developer-section .audience-item p {
+	color: var(--panel-muted);
+	margin: 0;
+}
+
+.developer-section .audience-item p a {
+	color: var(--footer-link);
+	text-decoration: underline;
+	text-underline-offset: 2px;
+}
+
+.developer-section .audience-item p a:hover,
+.developer-section .audience-item p a:focus-visible {
+	color: #FFFFFF;
+}
+
+.developer-section a:focus-visible {
+	outline-color: var(--footer-link);
+}
+
 /* Footer */
 footer {
 	background: var(--ink);
@@ -756,6 +832,14 @@ button:focus-visible,
 	.gallery h2,
 	.audience h2 {
 		font-size: 1.6em;
+	}
+
+	main > section.developer-section {
+		padding: 40px 0;
+	}
+
+	.developer-section h2 {
+		margin-bottom: 24px;
 	}
 
 	.form-page form {

@@ -10,10 +10,13 @@ document.addEventListener('DOMContentLoaded', () => {
 	}
 
 	function setupLightbox() {
-		const galleryItems = document.querySelectorAll('.gallery-item');
+		// Each gallery section navigates only its own items.
+		const galleries = Array.from(document.querySelectorAll('.gallery'))
+			.map((section) => Array.from(section.querySelectorAll('.gallery-item')))
+			.filter((items) => items.length > 0);
 		const lightbox = document.getElementById('lightbox');
 
-		if (!lightbox || galleryItems.length === 0) {
+		if (!lightbox || galleries.length === 0) {
 			return; // No gallery on this page
 		}
 
@@ -21,6 +24,7 @@ document.addEventListener('DOMContentLoaded', () => {
 		const closeBtn = document.querySelector('.lightbox-close');
 		const prevBtn = document.querySelector('.lightbox-prev');
 		const nextBtn = document.querySelector('.lightbox-next');
+		let currentItems = [];
 		let currentIndex = 0;
 		let lastFocused = null;
 
@@ -30,7 +34,7 @@ document.addEventListener('DOMContentLoaded', () => {
 		}
 
 		function showItem(index) {
-			const item = galleryItems[index];
+			const item = currentItems[index];
 			const type = item.getAttribute('data-type');
 			const source = item.getAttribute('data-source');
 			const label = itemLabel(item);
@@ -53,8 +57,9 @@ document.addEventListener('DOMContentLoaded', () => {
 			}
 		}
 
-		function openLightbox(index) {
+		function openLightbox(items, index) {
 			lastFocused = document.activeElement;
+			currentItems = items;
 			currentIndex = index;
 			showItem(currentIndex);
 			lightbox.classList.add('active');
@@ -70,29 +75,31 @@ document.addEventListener('DOMContentLoaded', () => {
 		}
 
 		function showNextItem() {
-			currentIndex = (currentIndex + 1) % galleryItems.length;
+			currentIndex = (currentIndex + 1) % currentItems.length;
 			showItem(currentIndex);
 		}
 
 		function showPrevItem() {
-			currentIndex = (currentIndex - 1 + galleryItems.length) % galleryItems.length;
+			currentIndex = (currentIndex - 1 + currentItems.length) % currentItems.length;
 			showItem(currentIndex);
 		}
 
-		galleryItems.forEach((item, index) => {
-			item.setAttribute('role', 'button');
-			item.setAttribute('tabindex', '0');
-			item.setAttribute('aria-label', 'Open ' + itemLabel(item));
+		galleries.forEach((items) => {
+			items.forEach((item, index) => {
+				item.setAttribute('role', 'button');
+				item.setAttribute('tabindex', '0');
+				item.setAttribute('aria-label', 'Open ' + itemLabel(item));
 
-			item.addEventListener('click', () => {
-				openLightbox(index);
-			});
+				item.addEventListener('click', () => {
+					openLightbox(items, index);
+				});
 
-			item.addEventListener('keydown', (event) => {
-				if (event.key === 'Enter' || event.key === ' ') {
-					event.preventDefault();
-					openLightbox(index);
-				}
+				item.addEventListener('keydown', (event) => {
+					if (event.key === 'Enter' || event.key === ' ') {
+						event.preventDefault();
+						openLightbox(items, index);
+					}
+				});
 			});
 		});
 
